@@ -1,0 +1,109 @@
+{
+  "months": [
+    "2026_12",
+    "2026_11",
+    "2026_10",
+    "2026_09",
+    "2026_08",
+    "2026_07",
+    "2026_06",
+    "2026_05",
+    "2026_04",
+    "2026_03"
+  ],
+  "hallOfFame": [
+    {
+      "id": "rule_100m",
+      "label": "全网总破1亿",
+      "file": "videos_rule_100m.json",
+      "totalCount": 4481
+    },
+    {
+      "id": "rule_50m",
+      "label": "总破5千万",
+      "file": "videos_rule_50m.json",
+      "totalCount": 50
+    },
+    {
+      "id": "rule_20m",
+      "label": "总破2千万",
+      "file": "videos_rule_20m.json",
+      "totalCount": 3442
+    },
+    {
+      "id": "rule_1m_long",
+      "label": "长视频总破100万",
+      "sharded": true,
+      "shardStrategy": "publishedYear",
+      "totalCount": 99016,
+      "shards": [
+        {
+          "key": "2026",
+          "label": "2026年",
+          "file": "videos_rule_1m_long_2026.json",
+          "count": 17564
+        },
+        {
+          "key": "2025",
+          "label": "2025年",
+          "file": "videos_rule_1m_long_2025.json",
+          "count": 17267
+        },
+        {
+          "key": "2024",
+          "label": "2024年",
+          "file": "videos_rule_1m_long_2024.json",
+          "count": 12078
+        },
+        {
+          "key": "2023",
+          "label": "2023年",
+          "file": "videos_rule_1m_long_2023.json",
+          "count": 12366
+        },
+        {
+          "key": "2022",
+          "label": "2022年",
+          "file": "videos_rule_1m_long_2022.json",
+          "count": 9709
+        },
+        {
+          "key": "2021",
+          "label": "2021年",
+          "file": "videos_rule_1m_long_2021.json",
+          "count": 8275
+        },
+        {
+          "key": "2020",
+          "label": "2020年",
+          "file": "videos_rule_1m_long_2020.json",
+          "count": 6660
+        },
+        {
+          "key": "2019",
+          "label": "2019年",
+          "file": "videos_rule_1m_long_2019.json",
+          "count": 4821
+        },
+        {
+          "key": "2018",
+          "label": "2018年",
+          "file": "videos_rule_1m_long_2018.json",
+          "count": 3714
+        },
+        {
+          "key": "2017",
+          "label": "2017年",
+          "file": "videos_rule_1m_long_2017.json",
+          "count": 2486
+        },
+        {
+          "key": "legacy",
+          "label": "2016及更早",
+          "file": "videos_rule_1m_long_legacy.json",
+          "count": 4076
+        }
+      ]
+    }
+  ]
+}
